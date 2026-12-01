@@ -66,13 +66,13 @@
 
 CrawlCheck (crawlcheck.io, owned and operated by VSNARY per its terms of service) checks whether AI systems can read a website: it shows what ChatGPT, Claude, Perplexity and Google crawlers actually get from a site and returns a free A-F grade with every problem named. It offers scheduled monitoring with regression alerts, paid fixes, executive reports, free tools (agent lens, robots.txt and llms.txt audits, Googlebot check, entity map validator), a site registry, datasets, a browser extension, and a developer API with MCP server, OpenAPI, and npm/PyPI SDKs.
 
-**Areas:** Company · AI Crawlers · SEO · Website Auditing · Agentic Web · LLMs.txt · MCP · Monitoring
+**Areas:** Company · AI Crawlers · SEO · Website Auditing · Agentic Web · llms.txt · MCP · Monitoring
 
 ## CrawlCheck on APIs.io
 
 Everything profiled for CrawlCheck is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/crawlcheck-io/](https://apis.io/providers/crawlcheck-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (128)
+### APIs (139)
 
 - [CrawlCheck Accuracy API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-accuracy-api/) — The Accuracy API from CrawlCheck — 1 operation(s) for accuracy.
 - [CrawlCheck Adoption API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-adoption-api/) — The Adoption API from CrawlCheck — 1 operation(s) for adoption.
@@ -202,6 +202,17 @@ Everything profiled for CrawlCheck is published on APIs.io rather than in this r
 - [CrawlCheck Licence API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-licence-api/) — The Licence API from CrawlCheck — 1 operation(s) for licence.
 - [CrawlCheck Phone Reputation API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-phone-reputation-api/) — The Phone Reputation API from CrawlCheck — 1 operation(s) for phone reputation.
 - [CrawlCheck Tls Posture API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-tls-posture-api/) — The Tls Posture API from CrawlCheck — 1 operation(s) for tls posture.
+- [CrawlCheck Access and disputes API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-access-and-disputes-api/) — Manage access, usage, removal requests, and disputes.
+- [CrawlCheck Business and visibility API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-business-and-visibility-api/) — Check business facts and measure visibility or citation in search and answer engines.
+- [CrawlCheck Certificates and registry API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-certificates-and-registry-api/) — Discover registered capabilities and check certificate or endpoint evidence.
+- [CrawlCheck Data and research API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-data-and-research-api/) — Access datasets, snapshots, public statistics, and research feeds.
+- [CrawlCheck Domain and crawler controls API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-domain-and-crawler-controls-api/) — Inspect domain control, crawler identity, content-use rights, and origin signals.
+- [CrawlCheck Evidence and verification API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-evidence-and-verification-api/) — Retrieve or verify signed receipts, proof records, logs, and lineage.
+- [CrawlCheck Fixes and remediation API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-fixes-and-remediation-api/) — Plan fixes, estimate their impact, and manage rollback records.
+- [CrawlCheck Monitoring and webhooks API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-monitoring-and-webhooks-api/) — Track changes, incidents, and monitored events, and manage delivery subscriptions.
+- [CrawlCheck Resolve and preflight API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-resolve-and-preflight-api/) — Resolve signed domain records, evaluate policy and obtain decisions before taking action.
+- [CrawlCheck Scanning and reports API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-scanning-and-reports-api/) — Run crawler measurements and read reports, findings, and tool results.
+- [CrawlCheck Service and developer reference API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-service-and-developer-reference-api/) — Find standards, schemas, service status, request budgets, and developer resources.
 
 ### Published properties
 
@@ -285,34 +296,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 76.9** — exemplar · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 75.8** — exemplar · rubric 0.30.0 · scored 2026-11-30
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.7 |
-| Contract quality | 63.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 82.9 |
-| Developer ergonomics | 77.9 |
-| Access clarity | 76.2 |
+| Discoverability | 98.3 |
+| Contract quality | 71.6 |
+| Contract governance | 35.6 |
+| Operational transparency | 85.7 |
+| Developer ergonomics | 73.2 |
+| Access clarity | 78.7 |
 
-**Agent readiness 54.0** — agent-ready (gated down from agent-native)
+**Agent readiness 55.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
-| Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -322,6 +333,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
