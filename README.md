@@ -74,10 +74,10 @@ Everything profiled for CrawlCheck is published on APIs.io rather than in this r
 
 ### APIs (15)
 
-- [CrawlCheck Changes API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-changes-api/) — The Changes API from CrawlCheck — 5 operation(s) for changes.
+- [CrawlCheck Changes API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-changes-api/) — The Changes API from CrawlCheck — operations for changes.
 - [CrawlCheck Core API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-core-api/) — The core contract: what an agent needs before it acts. These operations are the core contract. They stay at /api/v1 and keep answering for at least 180 days…
-- [CrawlCheck Incident API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-incident-api/) — The Incident API from CrawlCheck — 5 operation(s) for incident.
-- [CrawlCheck MCP API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-mcp-api/) — The Mcp API from CrawlCheck — 17 operation(s) for mcp.
+- [CrawlCheck Incident API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-incident-api/) — The Incident API from CrawlCheck — operations for incident.
+- [CrawlCheck MCP API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-mcp-api/) — The Mcp API from CrawlCheck — operations for mcp.
 - [CrawlCheck Access and disputes API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-access-and-disputes-api/) — Manage access, usage, removal requests, and disputes.
 - [CrawlCheck Business and visibility API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-business-and-visibility-api/) — Check business facts and measure visibility or citation in search and answer engines.
 - [CrawlCheck Certificates and registry API](https://apis.io/apis/crawlcheck-io/crawlcheck-io-certificates-and-registry-api/) — Discover registered capabilities and check certificate or endpoint evidence.
@@ -142,15 +142,22 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 Spectral rulesets for the provider's contracts.
 
-- [CrawlCheck API Rules](https://apis.io/rules/crawlcheck-io/crawlcheck-io-rules/)
+- [CrawlCheck — spectral rules](https://apis.io/rules/crawlcheck-io/crawlcheck-io-spectral/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [CrawlCheck Authentication](https://apis.io/security/crawlcheck-io/crawlcheck-io-authentication/)
 - [CrawlCheck Domain Security](https://apis.io/security/crawlcheck-io/crawlcheck-io-domain-security/)
+- [CrawlCheck Trust Center](https://apis.io/security/crawlcheck-io/crawlcheck-io-trust-center/)
 - [CrawlCheck Vulnerability Disclosure](https://apis.io/security/crawlcheck-io/crawlcheck-io-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [CrawlCheck Scopes](https://apis.io/scopes/crawlcheck-io/crawlcheck-io-scopes/)
 
 #### Plans and pricing (1)
 
@@ -177,6 +184,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://crawlcheck.io/changelog)
 - [Blog](https://crawlcheck.io/blog)
 - [Security](https://crawlcheck.io/security)
+- [Compliance](https://crawlcheck.io/trust)
 - [Trust centre](https://crawlcheck.io/trust)
 - [Terms of service](https://crawlcheck.io/terms)
 - [Privacy policy](https://crawlcheck.io/policy)
@@ -184,18 +192,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 77.4** — exemplar · rubric 0.30.0 · scored 2026-12-06
+**Kin Score 77.9** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 98.3 |
-| Contract quality | 75.4 |
+| Contract quality | 77.4 |
 | Contract governance | 35.6 |
 | Operational transparency | 85.7 |
 | Developer ergonomics | 73.2 |
 | Access clarity | 78.7 |
 
-**Agent readiness 61.5** — agent-ready (gated down from agent-native)
+**Agent readiness 61.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -222,7 +230,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
-| Dns Aid Index | yes |
+| Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
 
