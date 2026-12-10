@@ -100,6 +100,12 @@ Event-driven and webhook contracts.
 
 - [Crawlcheck Io Webhooks](https://apis.io/asyncapis/crawlcheck-io/crawlcheck-io-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Moved to /providers/crawlcheck-io/](https://apis.io/servers/crawlcheck-io/crawlcheck-mcp-server/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
